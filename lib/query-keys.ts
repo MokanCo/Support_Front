@@ -125,6 +125,11 @@ export const queryKeys = {
     public: (token: string) =>
       [...queryKeys.onboardings.all, "public", token] as const,
   },
+  announcements: {
+    all: ["announcements"] as const,
+    list: (filters: Record<string, unknown>) =>
+      [...queryKeys.announcements.all, "list", filters] as const,
+  },
   assets: {
     all: ["assets"] as const,
     lists: () => [...queryKeys.assets.all, "list"] as const,
