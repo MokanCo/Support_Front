@@ -34,6 +34,10 @@ export function invalidateSidebarCounts(queryClient: QueryClient) {
   return queryClient.invalidateQueries({ queryKey: ["sidebar"] });
 }
 
+export function invalidateAnnouncements(queryClient: QueryClient) {
+  return queryClient.invalidateQueries({ queryKey: queryKeys.announcements.all });
+}
+
 export function invalidateAssets(queryClient: QueryClient) {
   return queryClient.invalidateQueries({ queryKey: queryKeys.assets.all });
 }

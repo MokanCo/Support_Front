@@ -10,6 +10,7 @@ import {
   FileText,
   Headset,
   ImageIcon,
+  Megaphone,
   Wallet,
 } from "lucide-react";
 import type { UserRole } from "@/lib/user-roles";
@@ -56,6 +57,12 @@ export const NAV_ITEMS: NavItem[] = [
     icon: MessageSquare,
     roles: ["admin", "support"],
     badgeSource: "conversations",
+  },
+  {
+    href: "/dashboard/announcements",
+    label: "Announcements",
+    icon: Megaphone,
+    roles: ["admin"],
   },
   {
     href: "/dashboard/ar",
@@ -124,6 +131,7 @@ export function titleForPath(pathname: string): string {
     "/dashboard/locations": "Locations",
     "/dashboard/onboardings": "Onboardings",
     "/dashboard/conversations": "Conversations",
+    "/dashboard/announcements": "Announcements",
     "/dashboard/reports": "Reports",
     "/dashboard/boards": "Boards",
     "/dashboard/documents": "Documents",

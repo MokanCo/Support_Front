@@ -75,6 +75,11 @@ export function canManageAr(role: UserRole): boolean {
   return role === "admin";
 }
 
+/** Create, publish and delete announcements */
+export function canManageAnnouncements(role: UserRole): boolean {
+  return role === "admin";
+}
+
 /** AI Receptionist module. Limited to admins until call operations need a broader role. */
 export function canViewAiReceptionist(role: UserRole): boolean {
   return role === "admin";
